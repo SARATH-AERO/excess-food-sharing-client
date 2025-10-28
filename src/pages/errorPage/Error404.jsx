@@ -8,7 +8,7 @@ const Error404 = () => {
 
     return (
         <div>
-            <Helmet><title> Error - Community Food Sharing </title></Helmet>
+            <Helmet><title> Error - Excess Food Sharing </title></Helmet>
             <div className="max-w-3xl mx-auto px-7 h-screen flex justify-center items-center">
                 <div>
                     <div>

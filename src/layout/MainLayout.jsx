@@ -14,6 +14,13 @@ import logowhite from "../assets/Logo/logo_white.png"
 const MainLayout = () => {
     const { themeMode, changeThemeMode } = useThemeMode();
     const { user } = useContext(AllContext);
+// 💡 Always use the same color (#fa2471)
+const name = user?.displayName || "User";
+const firstLetter = name.charAt(0).toUpperCase();
+
+// You can use Tailwind’s arbitrary color syntax for custom hex colors:
+const colorStyle = { backgroundColor: "#fa2471" };
+
     
     return (
         
@@ -123,23 +130,33 @@ const MainLayout = () => {
                                     </> :
                                         <>
                                             <Link to={'/dashboard/profile'}>
-                                                <button
-                                                    type="button"
-                                                    className="flex mr-3 text-sm bg-gray-800 rounded-full md:mr-0 focus:ring-4 focus:ring-gray-300 dark:focus:ring-gray-600"
-                                                    id="user-menu-button"
-                                                    aria-expanded="false"
-                                                    data-dropdown-toggle="user-dropdown"
-                                                    data-dropdown-placement="bottom"
-                                                >
+                                            <button
+  type="button"
+  className="flex mr-3 items-center justify-center w-10 h-10 text-sm bg-transparent rounded-full md:mr-0 focus:ring-0"
+  id="user-menu-button"
+  aria-expanded="false"
+  data-dropdown-toggle="user-dropdown"
+  data-dropdown-placement="bottom"
+>
                                                     <span className="sr-only">Open user menu</span>
-                                                    <img
+                                                    {/* <img
                                                         className="w-9 h-9 rounded-full"
                                                         src={user?.photoURL || "https://i.ibb.co/k2mWfq6/placeholder.jpg"}
                                                         alt="user photo"
-                                                    />
+                                                    /> */}
+                                                    <div
+      style={{ backgroundColor: "#fa2471" }}
+      className="flex items-center justify-center w-10 h-10 rounded-full text-white text-lg font-semibold shadow-md"
+    >
+      {firstLetter}
+    </div>
+
+
+
                                                 </button>
                                             </Link>
                                         </>
+                                     
                                 }
                             </div>
 

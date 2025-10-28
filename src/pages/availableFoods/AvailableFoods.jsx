@@ -67,7 +67,7 @@ const AvailableFoods = () => {
 
     return (
         <div className="container mx-auto px-5 pb-24">
-            <Helmet><title>Available Foods - Community Food Sharing </title></Helmet>
+            <Helmet><title>Available Foods - Excess Food Sharing </title></Helmet>
             <section className="flex gap-4 py-11 flex-col lg:flex-row justify-center items-center">
                 <form className="flex-1 min-w-[350px] lg:min-w-max" onSubmit={handleSearch}>
                     <label

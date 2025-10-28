@@ -54,10 +54,10 @@ const routes = createBrowserRouter([
         element: <PrivateRoute> <DashboardLayOut></DashboardLayOut> </PrivateRoute>,
         errorElement: <Error404></Error404>,
         children: [
-            {
-                path: '',
-                element: <DashboardContent></DashboardContent>
-            },
+            // {
+            //     path: '',
+            //     element: <DashboardContent></DashboardContent>
+            // },
             {
                 path: 'profile',
                 element: <Profile></Profile>

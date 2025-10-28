@@ -5,12 +5,10 @@ import auth from "../config/AuthConfig";
 import { useEffect } from "react";
 
 const axiosSecure = axios.create({
-    baseURL: 'https://community-food-sharing-server-chi.vercel.app',
+    baseURL: 'http://localhost:5000',
     withCredentials: true
 })
 
-// http://localhost:5000
-//https://community-food-sharing-server-chi.vercel.app
 
 const useAxiosSecure = () => {
     const navigate = useNavigate()

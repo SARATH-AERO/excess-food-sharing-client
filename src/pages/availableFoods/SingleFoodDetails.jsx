@@ -87,7 +87,7 @@ const SingleFoodDetails = () => {
 
     return (
         <>
-            <Helmet><title>Single Food - Community Food Sharing </title></Helmet>
+            <Helmet><title>Single Food - Excess Food Sharing </title></Helmet>
             <section className="container mx-auto px-4 py-5">
                 <div className="mx-auto p-10 max-w-3xl shadow hover:shadow-md border my-6 rounded-md">
                     <h1 className="text-3xl dark:text-white">Donor Information</h1>

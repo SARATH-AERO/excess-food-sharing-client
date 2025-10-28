@@ -22,6 +22,15 @@ import { MdFoodBank } from 'react-icons/md';
 const DashboardLayOut = () => {
     const { themeMode, changeThemeMode } = useThemeMode();
     const { user } = useContext(AllContext);
+
+
+// 💡 Always use the same color (#fa2471)
+const name = user?.displayName || "User";
+const firstLetter = name.charAt(0).toUpperCase();
+
+// You can use Tailwind’s arbitrary color syntax for custom hex colors:
+const colorStyle = { backgroundColor: "#fa2471" };
+
     return (
 
 
@@ -130,20 +139,27 @@ const DashboardLayOut = () => {
                                     </> :
                                         <>
                                             <Link to={'/dashboard/profile'}>
-                                                <button
-                                                    type="button"
-                                                    className="flex mr-3 text-sm bg-gray-800 rounded-full md:mr-0 focus:ring-4 focus:ring-gray-300 dark:focus:ring-gray-600"
-                                                    id="user-menu-button"
-                                                    aria-expanded="false"
-                                                    data-dropdown-toggle="user-dropdown"
-                                                    data-dropdown-placement="bottom"
-                                                >
+                                            <button
+  type="button"
+  className="flex mr-3 items-center justify-center w-8 h-8 text-sm bg-transparent rounded-full md:mr-0 focus:ring-0"
+  id="user-menu-button"
+  aria-expanded="false"
+  data-dropdown-toggle="user-dropdown"
+  data-dropdown-placement="bottom"
+>
                                                     <span className="sr-only">Open user menu</span>
-                                                    <img
+                                                    {/* <img
                                                         className="w-9 h-9 rounded-full"
                                                         src={user?.photoURL || "https://i.ibb.co/k2mWfq6/placeholder.jpg"}
                                                         alt="user photo"
-                                                    />
+                                                    /> */}
+
+<div
+      style={{ backgroundColor: "#fa2471" }}
+      className="flex items-center justify-center w-10 h-10 rounded-full text-white text-lg font-semibold shadow-md"
+    >
+      {firstLetter}
+    </div>
                                                 </button>
                                             </Link>
                                         </>
@@ -174,7 +190,7 @@ const DashboardLayOut = () => {
                                     <aside className="flex items-center lg:min-h-[80vh] pl-5 lg:pl-0">
                                         <div className="flex-1 px-3 py-4">
                                             <ul className="space-y-2 font-medium dashboard-navigation">
-                                                <li>
+                                                {/* <li>
                                                     <Link
                                                         to={'/dashboard'}
                                                         className="flex items-center p-2 text-gray-900 rounded-lg dark:text-white hover:bg-gray-200 dark:hover:bg-gray-700 group"
@@ -191,7 +207,7 @@ const DashboardLayOut = () => {
                                                         </svg>
                                                         <span className="flex-1 ml-3 whitespace-nowrap group-hover:text-primary-defaultPrimaryColor dark:group-hover:text-primary-defaultPrimaryColor">Dashboard</span>
                                                     </Link>
-                                                </li>
+                                                </li> */}
                                                 <li>
                                                     <NavLink
                                                         to={'/dashboard/add-food'}

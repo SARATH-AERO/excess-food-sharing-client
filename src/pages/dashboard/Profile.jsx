@@ -15,16 +15,25 @@ const Profile = () => {
             });
     }
 
+  // 💡 Always use the same color (#fa2471)
+const name = user?.displayName || "User";
+const firstLetter = name.charAt(0).toUpperCase();
+
+// You can use Tailwind’s arbitrary color syntax for custom hex colors:
+const colorStyle = { backgroundColor: "#fa2471" };
+
     return (
         <div className="flex justify-center items-center py-8 px-5">
-            <Helmet><title> Profile - Community Food Sharing </title></Helmet>
+            <Helmet><title> Profile - Excess Food Sharing </title></Helmet>
             <div className="w-full max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-600 dark:border-gray-700">
                 <div className="flex flex-col items-center py-10">
-                    <img
-                        className="w-20 h-20 mb-3 rounded-full shadow-lg"
-                        src={user?.photoURL || 'https://i.ibb.co/k2mWfq6/placeholder.jpg'}
-                        alt="Bonnie image"
-                    />
+                <div
+  style={colorStyle}
+  className="w-14 h-14 mt-4 mb-3 rounded-full shadow-lg flex items-center justify-center text-white text-2xl font-semibold"
+>
+  {firstLetter}
+</div>
+
                     <h5 className="mb-1 text-xl font-medium text-gray-900 dark:text-white">
                         {user?.displayName || "name not found"}
                     </h5>

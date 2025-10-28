@@ -4,7 +4,7 @@ import swal from 'sweetalert';
 
 const FoodRequestCard = ({ food, handleDelete }) => {
 
-    const { food_name, food_id, donator_email, donator_name, request_date, pickup_location, expired_time, donation_money, _id, food_status } = food;
+    const { food_name, food_id, donator_email, donator_name, request_date, pickup_location, expired_time, donation_money, _id, food_status, requester_additional_notes } = food;
 
     return (
         <div>
@@ -16,6 +16,7 @@ const FoodRequestCard = ({ food, handleDelete }) => {
                 <p className='py-1 dark:text-white'><b>Pickup Location :</b> {pickup_location} </p>
                 <p className='py-1 dark:text-white'><b>Request Date :</b> {request_date} </p>
                 <p className='py-1 dark:text-white'><b>Your Donation Amount :</b> {donation_money} </p>
+                <p className='py-1 dark:text-white'><b>Requester Additional Notes :</b> {requester_additional_notes} </p>
                 <p className='py-1 dark:text-white'><b>Food Status :</b> <span className={food_status === "Available" ? "text-green-500" : "text-orange-500"}>{food_status}</span> </p>
                 <div>
                     <button

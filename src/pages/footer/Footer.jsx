@@ -107,13 +107,13 @@ const Footer = () => {
                                 </h2>
                                 <ul className="text-gray-500 dark:text-gray-400 font-medium">
                                     <li className="mb-4">
-                                        <p><b>Address :</b> London Eye, London, United Kingdom</p>
+                                        <p><b>Address :</b> Sholinga Nallor, Chennai, India</p>
                                     </li>
                                     <li className="mb-4">
-                                        <p><b>Phone :</b> +88 01735 42 83 25</p>
+                                        <p><b>Phone :</b> +91 8199632584</p>
                                     </li>
                                     <li className="mb-4">
-                                        <p><b>Email :</b> info@communityfood.com</p>
+                                        <p><b>Email :</b> info@excessfoodsharing.com</p>
                                     </li>
                                 </ul>
                             </div>
@@ -122,7 +122,7 @@ const Footer = () => {
                     <div className="border-t dark:border-gray-500 border-gray-200">
                         <div className="px-4 py-6 container mx-auto text-center">
                             <span className="text-sm text-gray-600 dark:text-gray-400 sm:text-center">
-                                © 2023 <a href="https://flowbite.com/">Community Food Sharing</a>. All Rights
+                                © 2025 <a href="https://flowbite.com/">Excesss Food Sharing</a>. All Rights
                                 Reserved.
                             </span>
                         </div>

@@ -65,7 +65,7 @@ const AvailableFoods = () => {
 
     return (
         <div className="container mx-auto px-5 pb-24">
-            <Helmet><title>Available Foods - Community Food Sharing </title></Helmet>
+            <Helmet><title>Available Foods - Excess Food Sharing </title></Helmet>
             <section>
                 <div className="py-11">
                     <form onSubmit={handleSearch}>

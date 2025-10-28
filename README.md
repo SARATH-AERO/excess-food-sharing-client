@@ -1,10 +1,7 @@
-## Community Food Sharing - Food Donation Website Overview
-
-#### Website Live link 1 >  [https://food-sharing-apps.netlify.app/](https://food-sharing-apps.netlify.app/)
-#### Website Live link 2 >  [https://food-sharing-apps.web.app/](https://food-sharing-apps.web.app/)
+## Excess Food Sharing - Food Donation Website Overview
 
 ### Project Description:
-Community Food Sharing is a compassionate platform designed to foster the sharing of surplus food among individuals, promoting community collaboration and addressing food scarcity. The website is committed to creating a space where individuals can contribute to the well-being of their community by sharing food resources.
+Excess Food Sharing is a compassionate platform designed to foster the sharing of surplus food among individuals, promoting community collaboration and addressing food scarcity. The website is committed to creating a space where individuals can contribute to the well-being of their community by sharing food resources.
 
 #### Excess Food Sharing:
 - Facilitates the seamless sharing of excess food resources within the community.
@@ -32,7 +29,7 @@ Community Food Sharing is a compassionate platform designed to foster the sharin
 - Mongoose used for interacting with the MongoDB database, ensuring efficient data management.
 
 #### Project Timeline:
-- The development of the Community Food Sharing website was successfully completed within a period of 4 days, showcasing the efficiency and agility of the development process.
+- The development of the Excess Food Sharing website was successfully completed within a period of 4 days, showcasing the efficiency and agility of the development process.
 
 #### Conclusion:
-Community Food Sharing stands as an impactful initiative, providing a digital space for fostering community collaboration through the sharing of excess food resources. With a user-friendly interface, robust security measures, and a commitment to addressing food scarcity, the website serves as a beacon for positive community engagement.
+Excess Food Sharing stands as an impactful initiative, providing a digital space for fostering community collaboration through the sharing of excess food resources. With a user-friendly interface, robust security measures, and a commitment to addressing food scarcity, the website serves as a beacon for positive community engagement.
