@@ -15,7 +15,7 @@ const Register = () => {
         const form = event.target;
         const name = form.name.value;
         const email = form.email.value;
-        const photo_url = form.photo_url.value;
+        const photo_url = form.photo_url?.value || "";
         const password = form.password.value;
         const confirm_pass = form.confirm_pass.value;
         const terms = form.terms.checked;

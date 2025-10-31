@@ -4,14 +4,14 @@ import swal from 'sweetalert';
 
 const FoodRequestCard = ({ food, handleDelete }) => {
 
-    const { food_name, food_id, donator_email, donator_name, request_date, pickup_location, expired_time, donation_money, _id, food_status, requester_additional_notes } = food;
+    const { food_name, food_id, donator_email, requester_name, request_date, pickup_location, expired_time, donation_money, _id, food_status, requester_additional_notes } = food;
 
     return (
         <div>
             <div className='shadow hover:shadow-md p-4 border group'>
                 <p className='py-1 dark:text-white'><b>Food Name :</b> <Link className='group-hover:text-primary-defaultPrimaryColor group-hover:underline' to={`/available-food/${food_id}`}> {food_name} </Link> </p>
-                <p className='py-1 dark:text-white'><b>Donar Name :</b> {donator_name} </p>
-                <p className='py-1 dark:text-white'><b>Donar Email :</b> {donator_email} </p>
+                <p className='py-1 dark:text-white'><b>Requester Name :</b> {requester_name} </p>
+                {/* <p className='py-1 dark:text-white'><b>Donar Email :</b> {donator_email} </p> */}
                 <p className='py-1 dark:text-white'><b>Expire Time :</b> {expired_time} </p>
                 <p className='py-1 dark:text-white'><b>Pickup Location :</b> {pickup_location} </p>
                 <p className='py-1 dark:text-white'><b>Request Date :</b> {request_date} </p>
